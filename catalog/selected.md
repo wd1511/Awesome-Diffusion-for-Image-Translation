@@ -16,6 +16,17 @@
 
 ## 2026
 
+- [OTTER: One-Step Teacher-Free Image Restoration via Nonparametric Score Distillation](https://arxiv.org/abs/2611.40957) · arXiv 2026
+- [DAWN: Regression and Flow Matching on LoRA-Tuned DINOv3 for Thermal-to-Visible Drone Imagery](https://arxiv.org/abs/2611.40261) · arXiv 2026
+- [LOCO: Local Light-Aware Object Compositing with Spatially Varying Illumination-Augmented Data](https://arxiv.org/abs/2611.39569) · NeurIPS 2026 (accepted)
+- [DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing](https://arxiv.org/abs/2611.39488) · arXiv 2026
+- [SPACE-SET: Staged Pixel-Space Adaptation of Conditioning and EO Generation for Low-Step SAR-to-EO Translation](https://arxiv.org/abs/2611.38782) · arXiv 2026
+- [Intrinsic Layers: Unifying Amodal Layering and Intrinsic Decomposition for Object Editing and Cross-Scene Reinsertion](https://arxiv.org/abs/2611.37846) · arXiv 2026
+- [FCEdit: Frequency-Calibrated Endpoint Correction for Source-Consistent Inversion-Free Flow Editing](https://arxiv.org/abs/2611.37258) · arXiv 2026
+- [IrisMix: Compositional Makeup Transfer and Editing with Layered Diffusion](https://arxiv.org/abs/2611.35956) · arXiv 2026
+- [DuoEdit: A Unified Local Video Editing Model Learning Only Two Primitive Operators](https://arxiv.org/abs/2611.35509) · arXiv 2026
+- [UltraEdit: Text-Guided Editing with Adaptive Coupling](https://arxiv.org/abs/2611.35262) · arXiv 2026
+- [ARCO: Regression-Anchored Controllable Diffusion for OCT-to-OCTA Translation](https://arxiv.org/abs/2611.35261) · arXiv 2026
 - [Improving and Expanding Video Editing Capabilities Without Videos](https://arxiv.org/abs/2611.34941) · arXiv 2026
 - [LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing](https://arxiv.org/abs/2611.33885) · arXiv 2026
 - [Hybrid Reinforcement Learning for One-step Degraded Infrared and Visible Image Fusion](https://neurips.cc/virtual/2026/poster/148710) · NeurIPS 2026 (accepted spotlight)
@@ -53,15 +64,18 @@
 - [iTryOn: Mastering Interactive Video Virtual Try-On with Spatial-Semantic Guidance](https://arxiv.org/abs/2605.21431) · ICML 2026
 - [Reasoning to Edit: Hypothetical Instruction-Based Image Editing with Visual Reasoning](https://arxiv.org/abs/2507.01908) · ICML 2026
 - [RefineFlow: Estimating the Editing Velocity with Geometric, Trajectory, and Locality Priors for Inversion Free Flow Editing](https://bmvc2026.bmva.org/proceedings/papers/paper_00786/) · BMVC 2026
+- [CanvasComposer: Personalized Group Photo Generation via a Multi-Reference Canvas](https://doi.org/10.1145/3829340.3842194) · SIGGRAPH Asia 2026 (Conference Papers)
+- [OmniRecolor: Compositional Multimodal Image Recoloring via Diffusion Flow Composition](https://doi.org/10.1145/3829340.3842291) · SIGGRAPH Asia 2026 (Conference Papers)
+- [Controllable Virtual Try-On via Video Generative Models](https://doi.org/10.1145/3829340.3842370) · SIGGRAPH Asia 2026 (Conference Papers)
 - [From Statics to Dynamics: Physics-Aware Image Editing with Latent Transition Priors](https://proceedings.mlr.press/v306/zhao26cf.html) · ICML 2026
 - [MotionEdit: Benchmarking and Learning Motion-Centric Image Editing](https://openaccess.thecvf.com/content/CVPR2026/html/Wan_MotionEdit_Benchmarking_and_Learning_Motion-Centric_Image_Editing_CVPR_2026_paper.html) · CVPR 2026
 - [The devil is in the details: Enhancing Video Virtual Try-On via Keyframe-Driven Details Injection](https://openaccess.thecvf.com/content/CVPR2026/html/He_The_devil_is_in_the_details_Enhancing_Video_Virtual_Try-On_CVPR_2026_paper.html) · CVPR 2026
 - [TripVVT: A Large-Scale Triplet Dataset and a Coarse-Mask Baseline for In-the-Wild Video Virtual Try-On](https://arxiv.org/abs/2604.27958) · ECCV 2026
 - [Query-Kontext: An Unified Multimodal Model for Image Generation and Editing](https://arxiv.org/abs/2509.26641) · ECCV 2026
-- [SciForma: Structure-Faithful Generation of Scientific Diagrams](https://arxiv.org/abs/2607.18091) · SIGGRAPH Asia 2026 (accepted)
-- [BridgeEdit: Scaling Bridge Models for Precise Image Editing](https://sa2026.conference-schedule.org/presentation/?id=papers_1649&sess=sess141) · SIGGRAPH Asia 2026 (accepted)
-- [RigIt: Precise Interactive Articulation of Objects in Images](https://rigit-project.github.io/static/pdfs/RigIt.pdf) · SIGGRAPH Asia 2026 (accepted)
-- [Geometry-Instructed Video Editing](https://arxiv.org/abs/2606.24225) · SIGGRAPH Asia 2026 (accepted)
+- [SciForma: Structure-Faithful Generation of Scientific Diagrams](https://doi.org/10.1145/3829340.3842172) · SIGGRAPH Asia 2026 (Conference Papers)
+- [BridgeEdit: Scaling Bridge Models for Precise Image Editing](https://doi.org/10.1145/3829340.3842247) · SIGGRAPH Asia 2026 (Conference Papers)
+- [RigIt: Precise Interactive Articulation of Objects in Images](https://doi.org/10.1145/3829340.3842367) · SIGGRAPH Asia 2026 (Conference Papers)
+- [Geometry-Instructed Video Editing](https://doi.org/10.1145/3829340.3842304) · SIGGRAPH Asia 2026 (Conference Papers)
 - [Layering Virtual Try-On](https://arxiv.org/abs/2607.22924) · ECCV 2026
 - [DBMSolver: A Training-free Diffusion Bridge Sampler for High-Quality Image-to-Image Translation](https://openaccess.thecvf.com/content/CVPR2026/html/Venugopal_DBMSolver_A_Training-free_Diffusion_Bridge_Sampler_for_High-Quality_Image-to-Image_Translation_CVPR_2026_paper.html) · CVPR 2026
 - [Structured Diffusion Bridges: Inductive Bias for Denoising Diffusion Bridges](https://arxiv.org/abs/2605.02973) · ICML 2026
@@ -86,6 +100,8 @@
 - [Are Image-to-Video Models Good Zero-Shot Image Editors?](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Are_Image-to-Video_Models_Good_Zero-Shot_Image_Editors_CVPR_2026_paper.html) · CVPR 2026
 - [Noise-Free One-Step LoRA for Task-Driven Image Restoration with Diffusion Priors](https://arxiv.org/abs/2607.25390) · ACCV 2026 (accepted)
 - [Dynamics-Inspired Diffusion for Foreground-Preserving Document Background Editing](https://arxiv.org/abs/2601.21857) · ACCV 2026 (accepted)
+- [Shape-Aware Diffusion for Nighttime Human Shadow Removal](https://doi.org/10.1145/3829339.3847816) · SIGGRAPH Asia 2026 Technical Communications
+- [SegRender: Precise Control of Product Component and Material Inpainting in Diffusion Models via Interactive Segmentation](https://doi.org/10.1145/3829333.3847878) · SIGGRAPH Asia 2026 Posters
 
 ## 2025
 

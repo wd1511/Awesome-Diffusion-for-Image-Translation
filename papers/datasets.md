@@ -2,7 +2,7 @@
 
 # Datasets and benchmarks
 
-**Last updated: 2026-11-26.**
+**Last updated: 2026-12-01.**
 
 [Datasets](datasets.md) | [2026](2026.md) | [2025](2025.md) | [2024](2024.md) | [2023](2023.md) | [2022](2022.md) | [2021 and earlier](before-2021.md)
 
@@ -35,6 +35,12 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 
 ### Style Transfer and Image Editing Benchmarks
 
+- DOMINO-Bench (151 real-world editing sequences with photographed outcomes for evaluating physical consistency across turns) [[Paper](https://arxiv.org/abs/2611.39488)] [[Project](https://cmlab-korea.github.io/DOMINO/)] <br>
+- LOCO-bench (photographed indoor composites for evaluating spatially varying illumination) [[Paper](https://arxiv.org/abs/2611.39569)] [[Project](https://jinseo.kr/LOCO)] <br>
+- PlaySyn-100K and PlayBench (105,724 reference-guided creative editing samples and 2,050 evaluation tasks) [[Paper](https://arxiv.org/abs/2611.40655)] <br>
+- SPRITE (491 structurally difficult text-guided image edits) [[Paper](https://arxiv.org/abs/2611.35262)] [[Data](https://huggingface.co/datasets/Oshikaka/SPRITE)] <br>
+- LayerBeauty (layered facial makeup for compositional transfer and editing) [[Paper](https://arxiv.org/abs/2611.35956)] [[Project](https://ming053l.github.io/IrisMix/)] <br>
+- IntrinsicPairs (paired object-present and object-absent scenes with amodal intrinsic annotations) [[Paper](https://arxiv.org/abs/2611.37846)] [[Project](https://cr-1201.github.io/IntrinsicLayers/)] <br>
 - LayoutLoop (multi-round 3D layout-controlled editing with appearance revisits, 2026) [[Paper](https://arxiv.org/abs/2611.33885)] [[Project](https://ykchizs.github.io/layoutrecall.github.io/)] <br>
 - LayerFolio (100,377 human-reviewed layered scenes for generation and editing, 2026) [[Paper](https://arxiv.org/abs/2611.30067)] [[Data](https://huggingface.co/datasets/FolioWeaver/LayerFolio)] <br>
 - EditSafetyBench (instruction-guided image editing safety, arXiv 2026) [[Paper](https://arxiv.org/abs/2611.26569)] <br>
@@ -52,13 +58,13 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 - DeCo-Bench (NeurIPS 2026) [[Paper](https://arxiv.org/abs/2610.39265)] <br>
 - LME-Bench (2026) [[Paper](https://arxiv.org/abs/2609.35611)] <br>
 - UniREditBench / UniREdit-Data-100K (ECCV 2026) [[Paper](https://eccv.ecva.net/virtual/2026/poster/4175)] <br>
-- SciFormaData-700K / SciFormaBench-2K (SIGGRAPH Asia 2026, accepted) [[Paper](https://arxiv.org/abs/2607.18091)] [[Data](https://huggingface.co/datasets/microsoft/SciFormaData-700K)] [[Benchmark](https://huggingface.co/datasets/microsoft/SciFormaBench)] <br>
+- SciFormaData-700K / SciFormaBench-2K (SIGGRAPH Asia 2026) [[Paper](https://arxiv.org/abs/2607.18091)] [[Proceedings](https://doi.org/10.1145/3829340.3842172)] [[Data](https://huggingface.co/datasets/microsoft/SciFormaData-700K)] [[Benchmark](https://huggingface.co/datasets/microsoft/SciFormaBench)] <br>
 - Language-based Image Colorization benchmark / Color-Turbo (2025) [[Paper](https://arxiv.org/abs/2503.14974)] [[Github](https://github.com/lyf1212/Color-Turbo)] <br>
 - StyleID (SIGGRAPH 2026) [[Paper](https://arxiv.org/abs/2604.21689)] [[Project](https://kwanyun.github.io/StyleID_page/)] <br>
 - ChartStyle-100K / ChartStyle-Bench (ECCV 2026) [[Paper](https://eccv.ecva.net/virtual/2026/poster/5569)] [[Resource](https://github.com/yuweiyang-anu/ChartStyle)] <br>
 - ABACUS (arXiv 2026; accepted at WACV 2027) [[Paper](https://arxiv.org/abs/2610.28316)] [[Resource](https://github.com/CEA-LIST/ABACUS)] <br>
-- EVR multi-reference editing dataset (SIGGRAPH Asia 2026, accepted) [[Paper](https://arxiv.org/abs/2607.29025)] [[Data](https://huggingface.co/datasets/moore12138/EVR_dataset)] <br>
-- GIVE-Data / GIVE-Bench (SIGGRAPH Asia 2026, accepted) [[Paper](https://arxiv.org/abs/2606.24225)] [[Project](https://geometry-instructed-video-editing.github.io/give/)] <br>
+- EVR multi-reference editing dataset (SIGGRAPH Asia 2026) [[Paper](https://arxiv.org/abs/2607.29025)] [[Proceedings](https://doi.org/10.1145/3829340.3842333)] [[Data](https://huggingface.co/datasets/moore12138/EVR_dataset)] <br>
+- GIVE-Data / GIVE-Bench (SIGGRAPH Asia 2026) [[Paper](https://arxiv.org/abs/2606.24225)] [[Proceedings](https://doi.org/10.1145/3829340.3842304)] [[Project](https://geometry-instructed-video-editing.github.io/give/)] <br>
 - MTEdit / MTEdit-Bench (2026) [[Paper](https://arxiv.org/abs/2610.23751)] <br>
 - 3CReal (2026) [[Paper](https://arxiv.org/abs/2610.23297)] [[Project](https://ming053l.github.io/FlashReFocus/)] <br>
 - Add-and-Preserve (2026) [[Paper](https://arxiv.org/abs/2611.06741)] [[Data](https://huggingface.co/datasets/Lyricccco/Add-and-Preserve)] <br>
@@ -83,10 +89,10 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 - LayerEditor-100K (2026) [[Paper](https://arxiv.org/abs/2610.24738)] <br>
 - P2P-Data / P2P-Bench (2026) [[Paper](https://arxiv.org/abs/2611.09387)] <br>
 - RCEdit-500K (ECCV 2026) [[Paper](https://eccv.ecva.net/virtual/2026/poster/5946)] <br>
-- RigIT-Synth / RigIT-CAO (SIGGRAPH Asia 2026, accepted) [[Paper](https://rigit-project.github.io/static/pdfs/RigIt.pdf)] [[Data (Synth)](https://huggingface.co/datasets/ayankashyap/RigIT-Synth)] [[Data (CAO)](https://huggingface.co/datasets/ayankashyap/RigIT-CAO)] <br>
+- RigIT-Synth / RigIT-CAO (SIGGRAPH Asia 2026) [[Paper](https://rigit-project.github.io/static/pdfs/RigIt.pdf)] [[Proceedings](https://doi.org/10.1145/3829340.3842367)] [[Data (Synth)](https://huggingface.co/datasets/ayankashyap/RigIT-Synth)] [[Data (CAO)](https://huggingface.co/datasets/ayankashyap/RigIT-CAO)] <br>
 - ScribbleEdit (2026) [[Paper](https://arxiv.org/abs/2610.09382)] <br>
 - SlideBench (2026) [[Paper](https://arxiv.org/abs/2610.14253)] <br>
-- STE25K (SIGGRAPH Asia 2026) [[Paper](https://arxiv.org/abs/2611.17733)] <br>
+- STE25K (SIGGRAPH Asia 2026) [[Paper](https://arxiv.org/abs/2611.17733)] [[Proceedings](https://doi.org/10.1145/3829340.3842375)] <br>
 - Transform-360K (2026) [[Paper](https://arxiv.org/abs/2610.34333)] <br>
 - V-CAPE (2026) [[Paper](https://arxiv.org/abs/2610.38611)] <br>
 - WeEdit (ECCV 2026) [[Paper](https://eccv.ecva.net/virtual/2026/poster/4337)] <br>
@@ -96,6 +102,11 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 
 ### Video Editing and Stylization Benchmarks
 
+- SmartEraser-Bench (1,000 synthetic and 100 real-world videos for overlay removal) [[Paper](https://arxiv.org/abs/2611.38788)] <br>
+- VMEBench (instruction-based human motion editing in real videos) [[Paper](https://arxiv.org/abs/2611.40463)] [[Project](https://szy-young.github.io/vmedit)] <br>
+- ChatVE-Bench (144 multi-turn video editing sessions) [[Paper](https://arxiv.org/abs/2611.35928)] [[Project](https://jiayizhanga.github.io/VideoBanana)] <br>
+- HumanCtrl-Bench (606 human-centric audiovisual generation and editing cases) [[Paper](https://arxiv.org/abs/2611.36824)] <br>
+- ProxyVerse-15K (14,923 video clips with editable 3D proxies) [[Paper](https://arxiv.org/abs/2611.36315)] [[Project](https://garfield-kh.github.io/ProxyVerse-15K/)] <br>
 - PhyCoVE (physical counterfactual edits with paired target videos, 2026) [[Paper](https://arxiv.org/abs/2611.29184)] [[Data](https://huggingface.co/datasets/ccmoony/PhyCoVE)] <br>
 - OmniEdit-Bench (2026) [[Paper](https://arxiv.org/abs/2608.05049)] [[Data](https://huggingface.co/datasets/OmniEdit-Bench/OmniEdit-Bench)] <br>
 - MoviEdit-Bench (2026) [[Paper](https://arxiv.org/abs/2611.02737)] [[Project](https://multi-shot-edit.github.io/)] <br>
