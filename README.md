@@ -2,7 +2,7 @@
 
 # Diffusion for Image-to-Image Translation [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/wd1511/Awesome-Diffusion-for-Image-Translation)
 
-Selected papers on diffusion and flow models for image translation, editing, and style transfer. **Last updated: 2026-12-01.** For the complete list of papers and their authors, see the [full bibliography](README-detailed.md).
+Selected papers on diffusion and flow models for image translation, editing, and style transfer. **Last updated: 2026-12-02.** For the complete list of papers and their authors, see the [full bibliography](README-detailed.md).
 
 [Datasets](#datasets) | [2026](#2026) | [2025](#2025) | [2024](#2024) | [2023](#2023) | [2022](#2022) | [2021 and earlier](#2021-and-earlier)
 
@@ -24,6 +24,11 @@ Selected papers on diffusion and flow models for image translation, editing, and
 
 ## 2026
 
+- [CoRest: Multi-View Image Restoration with Geometric Guidance](https://arxiv.org/abs/2612.02445) · arXiv 2026
+- [CalliCanvas: Geometry-Constrained Full-Page Chinese Calligraphy Generation from Visual References](https://arxiv.org/abs/2612.02117) · arXiv 2026
+- [Use What Helps, Ignore What Doesn't: Utility-Aware One-Step Diffusion for Reference-Based Super-Resolution](https://arxiv.org/abs/2612.01952) · arXiv 2026
+- [WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation](https://arxiv.org/abs/2612.01618) · arXiv 2026
+- [GRAVITY: Physically Grounded Audio-Visual Object Removal](https://arxiv.org/abs/2612.00215) · arXiv 2026
 - [OTTER: One-Step Teacher-Free Image Restoration via Nonparametric Score Distillation](https://arxiv.org/abs/2611.40957) · arXiv 2026
 - [DAWN: Regression and Flow Matching on LoRA-Tuned DINOv3 for Thermal-to-Visible Drone Imagery](https://arxiv.org/abs/2611.40261) · arXiv 2026
 - [LOCO: Local Light-Aware Object Compositing with Spatially Varying Illumination-Augmented Data](https://arxiv.org/abs/2611.39569) · NeurIPS 2026 (accepted)
@@ -72,6 +77,12 @@ Selected papers on diffusion and flow models for image translation, editing, and
 - [iTryOn: Mastering Interactive Video Virtual Try-On with Spatial-Semantic Guidance](https://arxiv.org/abs/2605.21431) · ICML 2026
 - [Reasoning to Edit: Hypothetical Instruction-Based Image Editing with Visual Reasoning](https://arxiv.org/abs/2507.01908) · ICML 2026
 - [RefineFlow: Estimating the Editing Velocity with Geometric, Trajectory, and Locality Priors for Inversion Free Flow Editing](https://bmvc2026.bmva.org/proceedings/papers/paper_00786/) · BMVC 2026
+- [Wavelet Phase Diffusion for Structurally and Semantically Consistent Sim-to-Real Translation](https://arxiv.org/abs/2607.21628) · WACV 2027 (accepted)
+- [AdaPhase: Navigating the Trajectory with Adaptive Frequency Modulation for Content-preserving Stylization](https://ai.postech.ac.kr/research/view/id/979) · WACV 2027 (accepted)
+- [FREE-Edit: Using Editing-aware Injection in Rectified Flow Models for Zero-shot Image-Driven Video Editing](https://doi.org/10.1109/icme66108.2026.11790636) · ICME 2026
+- [A High-Quality Benchmark and A MoE-Corrected Diffusion Model for Mural Image Restoration](https://doi.org/10.1109/icme66108.2026.11791488) · ICME 2026
+- [S2DRain: Single Step Diffusion Network via Degradation-Aware Adaptation for Image Deraining](https://doi.org/10.1145/3863947) · ACM TOMM 2026
+- [RefVideo-6M: A Reliable Reference-Based Dataset for Instructional Video Editing](https://arxiv.org/abs/2608.26101) · AAAI 2027 (accepted)
 - [CanvasComposer: Personalized Group Photo Generation via a Multi-Reference Canvas](https://doi.org/10.1145/3829340.3842194) · SIGGRAPH Asia 2026 (Conference Papers)
 - [OmniRecolor: Compositional Multimodal Image Recoloring via Diffusion Flow Composition](https://doi.org/10.1145/3829340.3842291) · SIGGRAPH Asia 2026 (Conference Papers)
 - [Controllable Virtual Try-On via Video Generative Models](https://doi.org/10.1145/3829340.3842370) · SIGGRAPH Asia 2026 (Conference Papers)

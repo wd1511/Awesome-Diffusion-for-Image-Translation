@@ -2,7 +2,7 @@
 
 # Datasets and benchmarks
 
-**Last updated: 2026-12-01.**
+**Last updated: 2026-12-02.**
 
 [Datasets](datasets.md) | [2026](2026.md) | [2025](2025.md) | [2024](2024.md) | [2023](2023.md) | [2022](2022.md) | [2021 and earlier](before-2021.md)
 
@@ -35,6 +35,9 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 
 ### Style Transfer and Image Editing Benchmarks
 
+- CalliCanvasBench (347 reference-conditioned full-page Chinese calligraphy generation cases) [[Paper](https://arxiv.org/abs/2612.02117)] <br>
+- Mural image restoration benchmark · ICME 2026 [[Paper](https://doi.org/10.1109/icme66108.2026.11791488)] <br>
+- ISED (instruction-guided sticker editing) · ICME 2026 [[Paper](https://doi.org/10.1109/icme66108.2026.11791845)] <br>
 - DOMINO-Bench (151 real-world editing sequences with photographed outcomes for evaluating physical consistency across turns) [[Paper](https://arxiv.org/abs/2611.39488)] [[Project](https://cmlab-korea.github.io/DOMINO/)] <br>
 - LOCO-bench (photographed indoor composites for evaluating spatially varying illumination) [[Paper](https://arxiv.org/abs/2611.39569)] [[Project](https://jinseo.kr/LOCO)] <br>
 - PlaySyn-100K and PlayBench (105,724 reference-guided creative editing samples and 2,050 evaluation tasks) [[Paper](https://arxiv.org/abs/2611.40655)] <br>
@@ -102,6 +105,9 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 
 ### Video Editing and Stylization Benchmarks
 
+- RefVideo-6M (5 million video editing samples and 1 million image editing samples, accepted at AAAI 2027) [[Paper](https://arxiv.org/abs/2608.26101)] [[Dataset](https://huggingface.co/datasets/RefVideo6M/RefVideo6M)] <br>
+- IsaacWave (49.6 hours of paired audiovisual simulations with and without an interacting object) [[Paper](https://arxiv.org/abs/2612.00215)] [[Dataset](https://huggingface.co/datasets/ZijunCui/IsaacWave)] <br>
+- TriAct-Bench (video object insertion with interactions and reactions from the surrounding scene) [[Paper](https://arxiv.org/abs/2612.00393)] <br>
 - SmartEraser-Bench (1,000 synthetic and 100 real-world videos for overlay removal) [[Paper](https://arxiv.org/abs/2611.38788)] <br>
 - VMEBench (instruction-based human motion editing in real videos) [[Paper](https://arxiv.org/abs/2611.40463)] [[Project](https://szy-young.github.io/vmedit)] <br>
 - ChatVE-Bench (144 multi-turn video editing sessions) [[Paper](https://arxiv.org/abs/2611.35928)] [[Project](https://jiayizhanga.github.io/VideoBanana)] <br>
@@ -113,6 +119,11 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 - CineCraft-120K (2026) [[Paper](https://arxiv.org/abs/2611.00899)] [[Data](https://huggingface.co/datasets/Anna-SY/CineCraft-120K)] <br>
 - LociArt-100K / LociArt Benchmark (2026) [[Paper](https://arxiv.org/abs/2610.36456)] [[Project](https://higherhu.github.io/lociart/)] <br>
 - AVE-Dataset (2026) [[Paper](https://arxiv.org/abs/2610.27947)] <br>
+
+### Image Restoration Benchmarks
+
+- BlurScope (rendered motion-blur exposures with matched sharp targets) [[Paper](https://arxiv.org/abs/2612.00266)] <br>
+- CodedHDR (27 coded RAW videos for evaluating single-shot HDR reconstruction) [[Paper](https://arxiv.org/abs/2612.00855)] [[GitHub](https://github.com/Prsteps/CodedHDR)] <br>
 
 ### Virtual Try-On Benchmarks
 
