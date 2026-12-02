@@ -48,6 +48,7 @@ Selected papers on diffusion and flow models for image translation, editing, and
 - [Fixing the Last Mile: Failure-Aware Image Restoration with Region-Specific Guidance](https://arxiv.org/abs/2611.26456) · arXiv 2026
 - [Training-Free Text-Guided Color Editing with Multi-Modal Diffusion Transformer](https://proceedings.iclr.cc/paper_files/paper/2026/hash/59f278de1619bdb6b53fd04e8e0976e0-Abstract-Conference.html) · ICLR 2026
 - [One-to-Many: Diverse and Bidirectional Image-to-Image Translation via Rectified Flow](https://arxiv.org/abs/2611.26058) · arXiv 2026
+- [FlashReFocus: Interactive Image Refocusing in Seconds](https://arxiv.org/abs/2610.23297) · arXiv 2026
 - [Qwen-Image-Layered: Towards Inherent Editability via Layer Decomposition](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Qwen-Image-Layered_Towards_Inherent_Editability_via_Layer_Decomposition_CVPR_2026_paper.html) · CVPR 2026
 - [Learning an Image Editing Model without Image Editing Pairs](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b4995cbd0b7f6a1a366ee65f9c4b02ac-Abstract-Conference.html) · ICLR 2026
 - [OmniGen2: Towards Instruction-Aligned Multimodal Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_OmniGen2_Towards_Instruction-Aligned_Multimodal_Generation_CVPR_2026_paper.html) · CVPR 2026
