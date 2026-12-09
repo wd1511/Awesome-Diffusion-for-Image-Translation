@@ -1,6 +1,6 @@
 # Full bibliography
 
-**Last updated: 2026-12-02.**
+**Last updated: 2026-12-09.**
 
 <details>
 <summary>Paper entry format</summary>
@@ -45,6 +45,8 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 
 ### Style Transfer and Image Editing Benchmarks
 
+- Lens-Edit-200M (203 million editing pairs for post-training image editors, 2026) [[Paper](https://arxiv.org/abs/2612.05807)] <br>
+- ORIE-25K / ORIE-Bench (ordinal references to repeated object instances in image editing, 2026) [[Paper](https://arxiv.org/abs/2612.08699)] <br>
 - CalliCanvasBench (347 reference-conditioned full-page Chinese calligraphy generation cases) [[Paper](https://arxiv.org/abs/2612.02117)] <br>
 - Mural image restoration benchmark · ICME 2026 [[Paper](https://doi.org/10.1109/icme66108.2026.11791488)] <br>
 - ISED (instruction-guided sticker editing) · ICME 2026 [[Paper](https://doi.org/10.1109/icme66108.2026.11791845)] <br>
@@ -115,6 +117,10 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 
 ### Video Editing and Stylization Benchmarks
 
+- WearAct-Bench (garment fidelity, long-term consistency and human–garment interaction, 2026) [[Paper](https://arxiv.org/abs/2612.13700)] [[Dataset](https://huggingface.co/datasets/TaobaoTmall-AlgorithmProducts/WearAct-Bench)] <br>
+- MSESpace (560 human-verified source videos and instructions for editing across shots, 2026) [[Paper](https://arxiv.org/abs/2612.10998)] <br>
+- AVANT-Bench (joint audio–video editing tasks and cross-modal consistency, 2026) [[Paper](https://arxiv.org/abs/2612.08199)] [[Project](https://kkwenz.github.io/AVANT/)] <br>
+- Video colorization and color propagation benchmark (153 real-world scenes and comparisons of 13 methods, 2026) [[Paper](https://arxiv.org/abs/2612.02608)] [[Project](https://videoprocessing.ai/benchmarks/video-colorization.html)] <br>
 - RefVideo-6M (5 million video editing samples and 1 million image editing samples, accepted at AAAI 2027) [[Paper](https://arxiv.org/abs/2608.26101)] [[Dataset](https://huggingface.co/datasets/RefVideo6M/RefVideo6M)] <br>
 - IsaacWave (49.6 hours of paired audiovisual simulations with and without an interacting object) [[Paper](https://arxiv.org/abs/2612.00215)] [[Dataset](https://huggingface.co/datasets/ZijunCui/IsaacWave)] <br>
 - TriAct-Bench (video object insertion with interactions and reactions from the surrounding scene) [[Paper](https://arxiv.org/abs/2612.00393)] <br>
@@ -157,6 +163,301 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 
 ## 2026
 
+**ImIR: Image-Instruction Tuning for All-in-One Image Restoration** <br>
+*Süleyman Aslan, Görkay Aydemir, Mısra Yavuz, Yunus Bilge Kurt, Nasrin Rahimi, Ahmet Rasim Emirdagi, Burak Can Biner, Mustafa Akın Yılmaz.* <br>
+**Image Restoration** <br>
+ACCV 2026. [[Proceedings](https://openaccess.thecvf.com/content/ACCV2026/html/Aslan_ImIR_Image-Instruction_Tuning_for_All-in-One_Image_Restoration_ACCV_2026_paper.html)] <br>
+
+**Latent geometry shapes fidelity in diffusion-based medical image super-resolution** <br>
+*Sebastian Cajas, Judith Ashaba, Rahul Gorijavolu, Sahil Kapadia, Hillary Clinton Kasimbazi, Leo Kinyera, Emmanuel Paul Kwesiga, Sri Sri Jaithra Varma Manthena, Luis Filipe Nakayama, Doreen Ninsiima, Leo Anthony Celi.* <br>
+**Medical Image Super-Resolution / Evaluation** <br>
+Scientific Reports 2026. [[Journal](https://doi.org/10.1038/s41598-026-82708-y)] <br>
+
+**S2C-LRD: Scale-semantic-controlled Latent Residual Diffusion Network for Arbitrary-scale Hyperspectral Image Super-resolution** <br>
+*Shuo Wang, Zhenbei Zhang, Yingdong Pi, Haiming Zhang, Xinyi Wang, Mi Wang.* <br>
+**Hyperspectral Image Super-Resolution** <br>
+Information Fusion 2026. [[Journal](https://doi.org/10.1016/j.inffus.2026.105060)] <br>
+
+**Robust Shadow Removal via Cross-Attentive Multi-Resolution Diffusion Models** <br>
+*Donghyun Han, Yuseok Bae, Byoung-Dai Lee.* <br>
+**Image Shadow Removal** <br>
+Neurocomputing 2026. [[Journal](https://doi.org/10.1016/j.neucom.2026.135904)] <br>
+
+**WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On** <br>
+*Mengting Chen, Zuan Gao, Taihang Hu, Yefeng Shen, Xingjian Wang, Zhao Wang, Zhengtao Wu, Hao Yan, Ge Wu, Hao Sun, Tao Liu, Yaqi Cai, Wei Li, Bo Zheng.* <br>
+**Virtual Try-On**, Taobao & Tmall Group <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.13700)] [[GitHub](https://github.com/TaobaoTmall-AlgorithmProducts/WearAct)] [[Dataset](https://huggingface.co/datasets/TaobaoTmall-AlgorithmProducts/WearAct-Bench)] [[Project](https://taobaotmall-algorithmproducts.github.io/wearact/)] <br>
+
+**Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3** <br>
+*Zhonghao Dai, Yunfeng Wu, Songhua Liu.* <br>
+**Video Editing** <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.13358)] <br>
+
+**Alters: Unifying Remote Sensing Generation and Dense Prediction via Image Editing** <br>
+*Ziyu Zhou, Zijian Hua, Keyan Hu, Junzhe Wang, Yinhe Liu, Yanfei Zhong.* <br>
+**Remote Sensing Image Editing**, Wuhan University & Hohai University & Central South University <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.12872)] <br>
+
+**NAGDiff: Pixel-Space Diffusion with Null-Space Guidance and Adaptive Token Granularity for Image Super-Resolution** <br>
+*Hao Chen, Junyang Chen, Jinshan Pan, Xindong Zhang, Jiangxin Dong.* <br>
+**Image Super-Resolution**, Nanjing University of Science and Technology & OPPO Research Institute <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.12848)] [[GitHub](https://github.com/Chanson94/NAGDiff)] <br>
+
+**Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams** <br>
+*Dingcheng Zhen, Qian Qiao, Bo Hu, Tan Yu, Xinsheng Wang.* <br>
+**Video Editing**, Soul AI Lab <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.12697)] [[Project](https://soul-ailab.github.io/Loxi-Edit)] [[GitHub](https://github.com/Soul-AILab/Loxi-Edit)] <br>
+
+**STAR: Task-Adaptive Dual-Axis Control for Unified Training-Free Image Editing** <br>
+*Yujeong Seo, Kwangsu Kim.* <br>
+**Image Editing** <br>
+arXiv 2026 (accepted at AAAI 2027). [[PDF](https://arxiv.org/abs/2612.12475)] <br>
+
+**HalluciText: Mitigating Text Hallucinations in Diffusion-Based Image Restoration** <br>
+*Zhiming Hu, Angela Ye, Ran Zhang, Tristan Ty Aumentado-Armstrong, Samrudhdhi B. Rangrej, Faraz Ali, Dong Huo, Konstantinos Derpanis, Alex Levinshtein, Iqbal Mohomed.* <br>
+**Image Restoration / Evaluation**, Samsung Electronics & University of Toronto & Vector Institute & York University <br>
+NeurIPS 2026 (accepted poster). [[PDF](https://arxiv.org/abs/2612.12446)] [[Conference](https://neurips.cc/virtual/2026/poster/155031)] [[Project](https://hallucitext.github.io/)] <br>
+
+**CLEMENS: Controllable Learning for Multi-Degradation Image Restoration and Enhancement with Selectivity** <br>
+*Qiyu Yang, Fayang Liu, Tingyu Yang, Yuchen Zhang, Yuan Cheng, Xiaoyun Yuan.* <br>
+**Image Restoration**, Shanghai Jiao Tong University <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.12441)] <br>
+
+**ReViseSR: Revising Generative Real-World Super-Resolution Where It Fails** <br>
+*Congyu Wang, Long Sun, Jiangxin Dong, Jinshan Pan.* <br>
+**Image Super-Resolution**, Nanjing University of Science and Technology & Hunan University <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.12336)] [[GitHub](https://github.com/cywang22/ReViseSR)] <br>
+
+**AGPOSR: Adaptive Generative Prior Orchestration for Image Super-Resolution** <br>
+*Junyang Chen, Jiangxin Dong, Hao Chen, Xindong Zhang, Jinshan Pan.* <br>
+**Image Super-Resolution**, Nanjing University of Science and Technology & OPPO Research Institute <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.12319)] [[GitHub](https://github.com/JyChen9811/AGPOSR)] <br>
+
+**DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer** <br>
+*Haoxiang Rao, Kailai Feng, Yuxiang Wei, Bo Chen, Yang Pan, Wei Zhou, Chun Liu, Xiaoming Li, Fang Zhao, Caifeng Shan, Jagmohan Chauhan, Yuan Gao, Daniel K. Du.* <br>
+**Image Editing** <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.12225)] [[Project](https://echrao.github.io/DreamLite2/)] <br>
+
+**Just Add Noise: Renoise-Denoise is a Universal Primitive for Generative Control** <br>
+*Emile Anand, Sarah Liaw, Richard Hoffmann, Jan van den Brand, Jacob Abernethy.* <br>
+**Training-Free Image and Video Editing**, Google Research & Georgia Tech & Harvard University & Caltech <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.11776)] <br>
+
+**Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps** <br>
+*Chih-Hao Lin, Jin Huang, Haoxiang Li, Shenlong Wang.* <br>
+**Image and Video Editing**, University of Illinois Urbana-Champaign & Pixocial <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.11698)] [[Project](https://chih-hao-lin.github.io/revelio-page/)] <br>
+
+**Inspiration Sliders: Exploring Inspiration with Training-Free Image Editing** <br>
+*Hila Manor, Matan Kleiner, Tomer Michaeli.* <br>
+**Image Editing** <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.11002)] [[Project](https://hilamanor.github.io/InspirationSliders/)] <br>
+
+**MSESpace: Benchmarking Multi-Shot Video Editing** <br>
+*Jiayang Xu, Majun Zhang, Xiaoda Yang, Jinting Wang, Sashuai Zhou, Zehan Wang, Siyu Chen, Changhao Pan, Chenyuhao Wen, Fan Zhuo, Zhou Zhao.* <br>
+**Video Editing / Evaluation** <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.10998)] <br>
+
+**Looped Conditioning for Generative Image Restoration** <br>
+*Tongtong Cheng, Xiaoxu Chen, Kai Li, Chunwei Tian.* <br>
+**Image Restoration**, The Chinese University of Hong Kong, Shenzhen & Alibaba Group <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.10918)] <br>
+
+**ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies** <br>
+*Yuanhong Zheng.* <br>
+**Video Editing**, Peking University <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.10888)] [[Project](https://yuanhong-zheng.github.io/proxyeditor/)] [[GitHub](https://github.com/Yuanhong-Zheng/proxyeditor)] <br>
+
+**Learning to Intervene: Execution-Grounded Policies for Counterfactual Traffic Video Editing** <br>
+*Yu Jiang, Xiangyu Li, Yunpeng Bai, Zhaomiao Guo, Qixing Huang.* <br>
+**Video Editing**, The University of Texas at Austin <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.10094)] <br>
+
+**Unlocking the High-Noise Regime for Faithful Real-Image Recoloring** <br>
+*Yuntong Li, Hengxing Liu, Hainuo Wang, Xiaojie Guo.* <br>
+**Image Recoloring**, Tianjin University <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.09492)] <br>
+
+**CamPrompt: Camera-Controlled Video-to-Video Generation from Text Prompt** <br>
+*Xinhao Liu, Kan Chen, Yuan Zhong, Pengchong Jin, Yan Xu, Zhuoyuan Chen, Ting Yu.* <br>
+**Video-to-Video Translation**, Google <br>
+arXiv 2026 (accepted at WACV 2027). [[PDF](https://arxiv.org/abs/2612.09374)] [[Conference](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers)] [[Project](https://camprompt.github.io/)] <br>
+
+**Distortion-Aware Inversion for Training-Free High-Resolution Editing** <br>
+*Xin Zhang, Yujiao Yang, Linghao Shen.* <br>
+**Image Editing** <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.08955)] <br>
+
+**R$^3$: Region-Relation Reasoning for All-in-One Image Restoration** <br>
+*Jiazhe Wei, Kangbiao Shi, Pengwei Zhang, Wei Dong, Haofei Qian, Peng Wu, Axi Niu.* <br>
+**Image Restoration**, Northwestern Polytechnical University & Institute of Automation, Chinese Academy of Sciences & Xi’an University of Architecture and Technology <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.08933)] <br>
+
+**Ordinally Referenced Image Editing: ORIE-Bench and the MorEdit Verification-Guided Agent** <br>
+*Xiaohaoyang Lei, Kai Cheng, Haojie Li, Kai Ma, Cunjian Chen.* <br>
+**Image Editing / Evaluation** <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.08699)] <br>
+
+**AVANT: Agentic Audio-Video Editing with Attention Control** <br>
+*Wen Zhang, Jiacong Xu, Dingqiang Ye, Vishal M. Patel.* <br>
+**Audiovisual Editing / Evaluation** <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.08199)] [[Project](https://kkwenz.github.io/AVANT/)] <br>
+
+**Stably Wrong: Temporal Filtering Stabilises Hallucination in Generative Video Super-Resolution** <br>
+*Guofu Tang, Jiaxing Lai.* <br>
+**Video Super-Resolution / Evaluation**, The Hong Kong University of Science and Technology (Guangzhou) <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.08166)] [[GitHub](https://github.com/PLANCK234/TexFlux)] [[Project](https://planck234.github.io/TexFlux/)] <br>
+
+**SCOPE: Support-Conditioned Planning for Efficient Image Editing** <br>
+*Morsali Mohammad, Escalera Sergio, Madadi Meysam.* <br>
+**Image Editing**, Universitat Politècnica de Catalunya & University of Barcelona <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.08148)] <br>
+
+**REVE: Region-Aware Velocity Extrapolation for Accelerated Image Editing** <br>
+*Jingxuan He, Siyu Xu, Yunke Wang, Chang Xu.* <br>
+**Image Editing**, The University of Sydney <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.07412)] <br>
+
+**PairFlow: Joint Distribution-Guided Dataset Distillation for Image Restoration** <br>
+*Hwalmin Lee, Minkyung Kim, Jae-Young Yim, Jae-Young Sim.* <br>
+**Image Restoration / Dataset Distillation** <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.07327)] <br>
+
+**PLID: Pixel-Latent Integration for High-Fidelity Image Motion Deblurring with One-Step Diffusion** <br>
+*Tianchen Wang, Xiaoyang Liu, Zheng Chen, Zihang Xu, Yuqian Zhang, Yang Lu, Chaoyu Feng, Dongqing Zou, Yulun Zhang.* <br>
+**Image Deblurring**, Shanghai Jiao Tong University & Xiaomi Corporation <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.07246)] <br>
+
+**LAMP: Learning Agentic Multidimensional Planning for Image Editing** <br>
+*Yuheng Wang, Zhuohan Bao, Runde Yang, Qiran Zhang, Fengyuan Ran, Ruijie Shi, Qi He, Haijie Gu, Lei Xiao, Shijia E, Chen Qian.* <br>
+**Image Editing** <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.07127)] <br>
+
+**SMORE: Scene Modeling Regularization for Zero-Shot Video Restoration** <br>
+*Yujin Ham, Abhinau K. Venkataramanan, Hamid R. Sheikh, Seok-Jun Lee.* <br>
+**Video Restoration** <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.06916)] <br>
+
+**LoCoFlow: Global Context-Guided Generative Flow Model for High-Resolution Local Motion Deblurring** <br>
+*Jue Gong, Zihan Zhou, Jingkai Wang, Zheng Chen, Yuqian Zhang, Yang Lu, Chaoyu Feng, Dongqing Zou, Yulun Zhang.* <br>
+**Image Deblurring**, Shanghai Jiao Tong University & Xiaomi Corporation <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.06871)] <br>
+
+**Variance Path Diffusion: Per-Region Noise Schedules for Inpainting and Motion In-Betweening** <br>
+*Seong Jong Yoo, Vaishnavi S Patil, Joseph JaJa, Yiannis Aloimonos, Cornelia Fermüller.* <br>
+**Image Inpainting / Video In-Betweening** <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.06453)] [[Project](https://seongjong-yoo.github.io/vpd/)] <br>
+
+**Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing** <br>
+*Hao Phung, Matan Levy, Kfir Aberman, Hadar Averbuch-Elor.* <br>
+**Video Editing**, Cornell University & Decart <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.06310)] [[Project](https://cornell-vailab.github.io/DnA/)] <br>
+
+**RulerEdit: Quantitative Image Editing via 3D Rulers** <br>
+*Jinglin Chen, Shiyi Zhang, Zetong Zhao, Shilin Ma, Yansong Tang.* <br>
+**Image Editing**, Tsinghua University <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.06292)] [[Project](https://cjl196.github.io/RulerEdit-page/)] <br>
+
+**Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training** <br>
+*Qinhong Yang, Yanchen Dong, Xiuyu Wu, Sirui Zhang, Yunuo Chen, Jinjing Zhao, Dong Chen, Fangyun Wei, Tianyi Wei, Ziyu Wan, Dongdong Chen, Ji Li, Xulin Li, Tao Gong, Qi Chu, Nenghai Yu.* <br>
+**Image Editing / Dataset** <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.05807)] [[GitHub](https://github.com/LensFamily/Lens-MoRE)] <br>
+
+**Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming** <br>
+*Jintao Zhang, Kai Jiang, Jintao Chen, Deyuan Liu, Yaole Wang, Xu Wang, Jungang Li, Zinan Guo, Qi Jia, Kunyan Dai, Xiaohang Wang, Yangshuai Liu, Haopeng Jin, Jingjiang Zhou, Zikun Dai, Zhanqiang Zhang, Huimei Wu, Shuyue Xiong, Baijun Song, Xuanyi Liu, Siyu Tao, Haoxu Wang, Ran Li, Dechuang Chen, Yuji Wang, Mang Ning, Chengyang Ye, Lei Zhao, Min Zhao, Hongzhou Zhu, Hengkai Tan, Zeyuan Wang, Chendong Xiang, Kaiwen Zheng, Zhijie Deng, Fan Bao, Jianfei Chen, Jun Zhu.* <br>
+**Video Editing**, Tsinghua University & ShengShu Technology <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.05429)] <br>
+
+**LoRAception: Predicting and Composing LoRAs for Content-Preserving Style Transfer** <br>
+*Oğuz Kağan Hitit, Hakan Çapuk, İdil Görgülü, Damla Görgülü, Erkut Erdem, Aykut Erdem.* <br>
+**Image Style Transfer** <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.04654)] <br>
+
+**Rover: Interaction-Preserving Video Reshooting** <br>
+*Chaoyue Song, Tianshi Cao, Kangxue Yin, Shengyu Huang, Tianchang Shen, Zan Gojcic, Fayao Liu, Guosheng Lin, Jiawei Ren.* <br>
+**Video Editing**, NVIDIA & Nanyang Technological University & A*STAR <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.04354)] [[Project](https://research.nvidia.com/labs/sil/projects/rover/)] <br>
+
+**Closer from Afar: Tackling Texture Smearing in Realistic Portrait Restoration** <br>
+*Jue Gong, Zihan Zhou, Kaidi Chen, Jingkai Wang, Zheng Chen, Yulun Zhang.* <br>
+**Face Restoration**, Shanghai Jiao Tong University <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.04102)] [[GitHub](https://github.com/gobunu/CloserFace)] <br>
+
+**GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization** <br>
+*Runqi Meng, Zonghao Lin, Anqi Tang, Ziyang Zong, An Yan, Yingfang Zhu, Fengjie Zhu, Leilei Cao.* <br>
+**Video Relighting**, Transsion & University of Electronic Science and Technology of China & Sun Yat-sen University <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.03474)] [[Project](https://gloss-relight.github.io/)] <br>
+
+**iPAD: Intrinsic Harmonization with Physically Anchored Diffusion for Realistic Image Compositing** <br>
+*Chenxin Zheng, Lechao Cheng, Shengeng Tang, Yimin Liu, Tianrui Hui, Nan Pu, Zhun Zhong.* <br>
+**Image Harmonization**, Hefei University of Technology <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.03423)] <br>
+
+**Domain-Adapted Stable Diffusion for Mask-Guided Residential Landscape Inpainting: A Small-Data Case Study** <br>
+*Moazzam Umer Gondal, Muhammad Arham, Abdullah Umar, Hamad Ul Qudous.* <br>
+**Image Inpainting**, National University of Computer and Emerging Sciences <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.03083)] <br>
+
+**Trajectory Drift Guides Dynamic Inference for Image Restoration** <br>
+*Qi Yu, Hanlin Wu, Xiaohui Sun.* <br>
+**Image Restoration** <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.02943)] <br>
+
+**HoliLight: Holistic Lighting Understanding, Estimation, and Editing** <br>
+*Zitian Zhang, Sam Sartor, Valentin Deschaintre, Michael Fischer, Zhixin Shu, Yannick Hold-Geoffroy, Jean-François Lalonde, Iliyan Georgiev.* <br>
+**Image Relighting**, Université Laval & Adobe Research <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.02776)] [[Project](https://lvsn.github.io/HoliLight)] <br>
+
+**A Comprehensive Benchmark for Evaluating Video Colorization and Color Propagation Methods** <br>
+*Sergey Muravlev, Sergey Lavrushkin, David Chikovani, Dmitriy Vatolin.* <br>
+**Video Colorization / Evaluation** <br>
+ICASSP 2026. [[PDF](https://arxiv.org/abs/2612.02608)] [[Proceedings](https://doi.org/10.1109/ICASSP55912.2026.11461527)] [[Project](https://videoprocessing.ai/benchmarks/video-colorization.html)] <br>
+
+**TGSR: Text-Grounded Diffusion for Faithful Image Super-Resolution** <br>
+*Zhiming Hu, Ran Zhang, Angela Ye, Raghav Goyal, Faraz Ali, Tristan Ty Aumentado-Armstrong, Samrudhdhi B. Rangrej, Konstantinos G. Derpanis, Iqbal Mohomed, Alex Levinshtein.* <br>
+**Image Super-Resolution**, Samsung Electronics & AMD & University of Toronto & Vector Institute & York University <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2610.14281)] <br>
+
+**Principled static reframing in motion transfer with video diffusion models** <br>
+*Donggyu Lee, Seongmin Hong, Se Young Chun.* <br>
+**Video Motion Transfer** <br>
+Computer Vision and Image Understanding 2026. [[Journal](https://doi.org/10.1016/j.cviu.2026.105058)] <br>
+
+**From pixels to pigments: a physics-informed diffusion framework for scientific mural restoration** <br>
+*Junwei Bai, Fazhi He, Chuanlong Ye, Rubin Fan, Yupeng Song.* <br>
+**Image Restoration / Mural Restoration** <br>
+Pattern Recognition (2027 issue). [[Journal](https://doi.org/10.1016/j.patcog.2026.115507)] <br>
+
+**CODE: Multimodal medical image fusion via conditional diffusion model** <br>
+*Wei Tang, Fazhi He, Yu Liu, Shengjie Zhao.* <br>
+**Medical Image Fusion** <br>
+Pattern Recognition (2027 issue). [[Journal](https://doi.org/10.1016/j.patcog.2026.115467)] <br>
+
+**Diffusion-guided blind image super-resolution via spatial-prior-oriented asymmetric disentanglement** <br>
+*Liangbo Qi, Qingran Liu, Shanshan Wang, Wei Li.* <br>
+**Image Super-Resolution** <br>
+Computer Vision and Image Understanding 2026. [[Journal](https://doi.org/10.1016/j.cviu.2026.105060)] <br>
+
+**Observation-referenced diffusion-prior optimization for low-count PET restoration** <br>
+*Hongmei Tang, Qiyang Zhang, Yunlong Gao, Jiehua Xu, Hairong Zheng, Dong Liang, Xiaohua Zhu, Zhanli Hu.* <br>
+**Medical Image Restoration** <br>
+Pattern Recognition (2027 issue). [[Journal](https://doi.org/10.1016/j.patcog.2026.115455)] <br>
+
+**Restoring Weather-Degraded and Compressed Images via DCT-Aligned Diffusion and Spectral Quantization** <br>
+*Wenxuan Fang, Chao Wang, Ziqi Gu, Jiangwei Weng, Junkai Fan, Jian Yang, Jun Li.* <br>
+**Image Restoration**, Nanjing University of Science and Technology & Nanjing Xiaozhuang University <br>
+IEEE Transactions on Circuits and Systems for Video Technology 2026. [[Journal](https://doi.org/10.1109/tcsvt.2026.3760826)] <br>
+
+**SAG: Structure-Preserving and Semantics-Enhanced Text-to-Image Editing via Selective Attention Guidance** <br>
+*Zhenbo Yu, Jian Jin, Chao Wang, Jian Yang, Lei Luo.* <br>
+**Image Editing**, Nanjing University of Science and Technology <br>
+IEEE Transactions on Circuits and Systems for Video Technology 2026. [[Journal](https://doi.org/10.1109/tcsvt.2026.3723075)] <br>
+
+**Representation Disentangled Contrastive Optimization and Latent Correction: Breaking Semantic Gaps in Image Editing** <br>
+*Yusen Zhang, Min Li, Guanye Xiong, Song Yan, Xianjie Zhang, Yujie He.* <br>
+**Image Editing**, Rocket Force University of Engineering & University of Science and Technology of China <br>
+IEEE Transactions on Circuits and Systems for Video Technology 2026. [[Journal](https://doi.org/10.1109/tcsvt.2026.3729204)] <br>
+
 **CoRest: Multi-View Image Restoration with Geometric Guidance** <br>
 *Yu-Ju Tsai, Lee Hsin-Ying, Ming-Hsuan Yang.* <br>
 **Image Restoration**, University of California, Merced <br>
@@ -177,7 +478,7 @@ arXiv 2026. [[PDF](https://arxiv.org/abs/2612.01952)] <br>
 **Image Super-Resolution / Evaluation**, Technical University of Munich & German Aerospace Center & Munich Center for Machine Learning <br>
 ISPRS Congress 2026 (oral). [[PDF](https://arxiv.org/abs/2612.01662)] [[DOI](https://doi.org/10.5194/isprs-annals-XI-3-2026-215-2026)] <br>
 
-**Manufactured Matches: Generative Face Restoration Inflates False Alarms in Open-Set Low-Resolution Recognition** <br>
+**Manufactured Matches: Reference-Guided Face Restoration Inflates False Alarms in Open-Set Low-Resolution Face Recognition** <br>
 *Alexander Apartsin, Yehudit Aperstein.* <br>
 **Face Restoration / Evaluation**, Holon Institute of Technology & Afeka College of Engineering <br>
 arXiv 2026. [[PDF](https://arxiv.org/abs/2612.01644)] <br>
@@ -200,7 +501,8 @@ arXiv 2026. [[PDF](https://arxiv.org/abs/2612.01206)] <br>
 **MSO-Diff: Tuning-Free Controlled Multi-Subject and Multi-Object Personalization in Text-to-Image Diffusion Models** <br>
 *Muhammad Rifqi Fauzi, Novanto Yudistira, Gembong Edhi Setyawan, Yuta Nakashima.* <br>
 **Reference-Guided Image Synthesis**, Universitas Brawijaya & The University of Osaka <br>
-ACCV 2026 (accepted). [[PDF](https://arxiv.org/abs/2612.01052)] [[Conference](https://openreview.net/forum?id=qs1GzvNKXm)] [[GitHub](https://github.com/MRifqiFz/MSO-Diff)] <br>
+ACCV 2026. [[PDF](https://arxiv.org/abs/2612.01052)] [[Conference](https://openreview.net/forum?id=qs1GzvNKXm)] [[GitHub](https://github.com/MRifqiFz/MSO-Diff)]
+[[Proceedings](https://openaccess.thecvf.com/content/ACCV2026/html/Fauzi_MSO-Diff_Tuning-Free_Controlled_Multi-Subject_and_Multi-Object_Personalization_in_Text-to-Image_Diffusion_ACCV_2026_paper.html)] <br>
 
 **Let Diffusion Turn to Fidelity: A One-Step x-Prediction Diffusion Model for Faithful Real-World Image Super-Resolution** <br>
 *Luyang Xiao, Zijiu Yang, Yong Liu, Yanyin Guo, Junwei Li.* <br>
@@ -1665,7 +1967,8 @@ arXiv 2026. [[PDF](https://arxiv.org/abs/2610.05066)]
 *Duc Khoan Le, Kim Ngoc Tran, Minh Nhat Le, Thanh An Tran, Viet Toan Nguyen, Khanh An Lay, Tran Thai Son, Hoang Pham Minh.* <br>
 **Image Style Transfer**, Faculty of Information Technology, University of Science, Ho Chi Minh City, Vietnam & Vietnam National University, Ho Chi Minh City, Vietnam <br>
 ACCV 2026. [[PDF](https://arxiv.org/abs/2610.04922)]
-[[Github](https://github.com/pixelchemy-research/TRACE)] <br>
+[[Github](https://github.com/pixelchemy-research/TRACE)]
+[[Proceedings](https://openaccess.thecvf.com/content/ACCV2026/html/Khoan_TRACE_Time-Adaptive_Residual_Attention_Control_with_Content-Style_decomposition_for_Training-Free_ACCV_2026_paper.html)] <br>
 
 **FASTER: Fast Adjoint Stochastic Transport for Endpoint Refinement in Reward-Guided Image Editing** <br>
 *Yimiao Zhou, Zejia Zhong, Jingya Wang, Ye Shi.* <br>
@@ -4217,36 +4520,36 @@ Multimedia Systems 2026. [[PDF](https://arxiv.org/abs/2510.10910)]
 **TDiR: Transformer based Diffusion for Image Restoration Tasks** <br>
 *Abbas Anwar, Ibrahim Radwan, Ali Arshad Nasir, Mudassir Masood, Saeed Anwar.* <br>
 **Image Restoration**, University of Technology Nowshera & National University of Computer and Emerging Sciences & University of Canberra & King Fahd University of Petroleum and Minerals & University of Western Australia <br>
-ACCV 2026 (accepted). [[PDF](https://arxiv.org/abs/2506.20302)]
-[[Conference](https://accv2026.org/accepted-papers/)] <br>
+ACCV 2026. [[PDF](https://arxiv.org/abs/2506.20302)]
+[[Proceedings](https://openaccess.thecvf.com/content/ACCV2026/html/Anwar_TDiR_Transformer_based_Diffusion_for_Image_Restoration_Tasks_ACCV_2026_paper.html)] <br>
 
 **Self-Distilled Diffusion for Super-Resolution** <br>
 *JoonKyu Park, Kyoung Mu Lee.* <br>
 **Image Super-Resolution** <br>
-ACCV 2026 (accepted). [[Conference](https://accv2026.org/accepted-papers/)] <br>
+ACCV 2026. [[Proceedings](https://openaccess.thecvf.com/content/ACCV2026/html/Park_Self-Distilled_Diffusion_for_Super-Resolution_ACCV_2026_paper.html)] <br>
 
 **Noise-Free One-Step LoRA for Task-Driven Image Restoration with Diffusion Priors** <br>
 *Jaeha Kim, Kyoung Mu Lee.* <br>
 **Image Restoration**, Seoul National University <br>
-ACCV 2026 (accepted). [[PDF](https://arxiv.org/abs/2607.25390)]
+ACCV 2026. [[PDF](https://arxiv.org/abs/2607.25390)]
 [[Github](https://github.com/JaehaKim97/NOLA-IR)]
-[[Conference](https://accv2026.org/accepted-papers/)] <br>
+[[Proceedings](https://openaccess.thecvf.com/content/ACCV2026/html/Kim_Noise-Free_One-Step_LoRA_for_Task-Driven_Image_Restoration_with_Diffusion_Priors_ACCV_2026_paper.html)] <br>
 
 **Dynamics-Inspired Diffusion for Foreground-Preserving Document Background Editing** <br>
 *Taewon Kang, Yu Shen, Ming C. Lin.* <br>
 **Image Editing**, University of Maryland, College Park & Adobe Research <br>
-ACCV 2026 (accepted). [[PDF](https://arxiv.org/abs/2601.21857)]
-[[Conference](https://accv2026.org/accepted-papers/)] <br>
+ACCV 2026. [[PDF](https://arxiv.org/abs/2601.21857)]
+[[Proceedings](https://openaccess.thecvf.com/content/ACCV2026/html/Kang_Dynamics-Inspired_Diffusion_for_Foreground-Preserving_Document_Background_Editing_ACCV_2026_paper.html)] <br>
 
 **DA-CoLoR: Scalable Text-Guided Long-Video Colorization with Dual Attention and Video Diffusion** <br>
 *Rintaro Kimura, Keiji Yanai.* <br>
 **Image Colorization**, The University of Electro-Communications <br>
-ACCV 2026 (accepted). [[Conference](https://accv2026.org/accepted-papers/)] <br>
+ACCV 2026. [[Proceedings](https://openaccess.thecvf.com/content/ACCV2026/html/Kimura_DA-CoLoR_Scalable_Text-Guided_Long-Video_Colorization_with_Dual_Attention_and_Video_ACCV_2026_paper.html)] <br>
 
 **CleanEdit: Decoupling Editing and Preservation in Rectified Flow via Clean Estimates** <br>
 *Zijian Wu, Jinjia Zhou.* <br>
 **Image Editing** <br>
-ACCV 2026 (accepted). [[Conference](https://accv2026.org/accepted-papers/)] <br>
+ACCV 2026. [[Proceedings](https://openaccess.thecvf.com/content/ACCV2026/html/Wu_CleanEdit_Decoupling_Editing_and_Preservation_in_Rectified_Flow_via_Clean_ACCV_2026_paper.html)] <br>
 
 **Improved Diffusion-based Image Colorization via Piggybacked Models** <br>
 *Hanyuan Liu, Jinbo Xing, Minshan Xie, Chengze Li, Tien-Tsin Wong.* <br>

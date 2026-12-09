@@ -2,7 +2,7 @@
 
 # Datasets and benchmarks
 
-**Last updated: 2026-12-02.**
+**Last updated: 2026-12-09.**
 
 [Datasets](datasets.md) | [2026](2026.md) | [2025](2025.md) | [2024](2024.md) | [2023](2023.md) | [2022](2022.md) | [2021 and earlier](before-2021.md)
 
@@ -35,6 +35,8 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 
 ### Style Transfer and Image Editing Benchmarks
 
+- Lens-Edit-200M (203 million editing pairs for post-training image editors, 2026) [[Paper](https://arxiv.org/abs/2612.05807)] <br>
+- ORIE-25K / ORIE-Bench (ordinal references to repeated object instances in image editing, 2026) [[Paper](https://arxiv.org/abs/2612.08699)] <br>
 - CalliCanvasBench (347 reference-conditioned full-page Chinese calligraphy generation cases) [[Paper](https://arxiv.org/abs/2612.02117)] <br>
 - Mural image restoration benchmark · ICME 2026 [[Paper](https://doi.org/10.1109/icme66108.2026.11791488)] <br>
 - ISED (instruction-guided sticker editing) · ICME 2026 [[Paper](https://doi.org/10.1109/icme66108.2026.11791845)] <br>
@@ -105,6 +107,10 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 
 ### Video Editing and Stylization Benchmarks
 
+- WearAct-Bench (garment fidelity, long-term consistency and human–garment interaction, 2026) [[Paper](https://arxiv.org/abs/2612.13700)] [[Dataset](https://huggingface.co/datasets/TaobaoTmall-AlgorithmProducts/WearAct-Bench)] <br>
+- MSESpace (560 human-verified source videos and instructions for editing across shots, 2026) [[Paper](https://arxiv.org/abs/2612.10998)] <br>
+- AVANT-Bench (joint audio–video editing tasks and cross-modal consistency, 2026) [[Paper](https://arxiv.org/abs/2612.08199)] [[Project](https://kkwenz.github.io/AVANT/)] <br>
+- Video colorization and color propagation benchmark (153 real-world scenes and comparisons of 13 methods, 2026) [[Paper](https://arxiv.org/abs/2612.02608)] [[Project](https://videoprocessing.ai/benchmarks/video-colorization.html)] <br>
 - RefVideo-6M (5 million video editing samples and 1 million image editing samples, accepted at AAAI 2027) [[Paper](https://arxiv.org/abs/2608.26101)] [[Dataset](https://huggingface.co/datasets/RefVideo6M/RefVideo6M)] <br>
 - IsaacWave (49.6 hours of paired audiovisual simulations with and without an interacting object) [[Paper](https://arxiv.org/abs/2612.00215)] [[Dataset](https://huggingface.co/datasets/ZijunCui/IsaacWave)] <br>
 - TriAct-Bench (video object insertion with interactions and reactions from the surrounding scene) [[Paper](https://arxiv.org/abs/2612.00393)] <br>

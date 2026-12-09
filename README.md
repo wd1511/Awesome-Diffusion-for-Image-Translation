@@ -2,7 +2,7 @@
 
 # Diffusion for Image-to-Image Translation [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/wd1511/Awesome-Diffusion-for-Image-Translation)
 
-Selected papers on diffusion and flow models for image translation, editing, and style transfer. **Last updated: 2026-12-02.** For the complete list of papers and their authors, see the [full bibliography](README-detailed.md).
+Selected papers on diffusion and flow models for image translation, editing, and style transfer. **Last updated: 2026-12-09.** For the complete list of papers and their authors, see the [full bibliography](README-detailed.md).
 
 [Datasets](#datasets) | [2026](#2026) | [2025](#2025) | [2024](#2024) | [2023](#2023) | [2022](#2022) | [2021 and earlier](#2021-and-earlier)
 
@@ -24,6 +24,16 @@ Selected papers on diffusion and flow models for image translation, editing, and
 
 ## 2026
 
+- [WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On](https://arxiv.org/abs/2612.13700) · arXiv 2026
+- [STAR: Task-Adaptive Dual-Axis Control for Unified Training-Free Image Editing](https://arxiv.org/abs/2612.12475) · arXiv 2026 (accepted at AAAI 2027)
+- [HalluciText: Mitigating Text Hallucinations in Diffusion-Based Image Restoration](https://neurips.cc/virtual/2026/poster/155031) · NeurIPS 2026 (accepted poster)
+- [Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps](https://arxiv.org/abs/2612.11698) · arXiv 2026
+- [MSESpace: Benchmarking Multi-Shot Video Editing](https://arxiv.org/abs/2612.10998) · arXiv 2026
+- [Unlocking the High-Noise Regime for Faithful Real-Image Recoloring](https://arxiv.org/abs/2612.09492) · arXiv 2026
+- [Variance Path Diffusion: Per-Region Noise Schedules for Inpainting and Motion In-Betweening](https://arxiv.org/abs/2612.06453) · arXiv 2026
+- [Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training](https://arxiv.org/abs/2612.05807) · arXiv 2026
+- [Rover: Interaction-Preserving Video Reshooting](https://arxiv.org/abs/2612.04354) · arXiv 2026
+- [iPAD: Intrinsic Harmonization with Physically Anchored Diffusion for Realistic Image Compositing](https://arxiv.org/abs/2612.03423) · arXiv 2026
 - [CoRest: Multi-View Image Restoration with Geometric Guidance](https://arxiv.org/abs/2612.02445) · arXiv 2026
 - [CalliCanvas: Geometry-Constrained Full-Page Chinese Calligraphy Generation from Visual References](https://arxiv.org/abs/2612.02117) · arXiv 2026
 - [Use What Helps, Ignore What Doesn't: Utility-Aware One-Step Diffusion for Reference-Based Super-Resolution](https://arxiv.org/abs/2612.01952) · arXiv 2026
@@ -117,8 +127,8 @@ Selected papers on diffusion and flow models for image translation, editing, and
 - [Amortized Guidance for Image Inpainting with Pretrained Diffusion Models](https://arxiv.org/abs/2605.13010) · NeurIPS 2026 (accepted)
 - [EarthBridge: A Solution for 4th Multi-modal Aerial View Image Challenge Translation Track](https://openaccess.thecvf.com/content/CVPR2026W/PBVS/html/Chen_EarthBridge_A_Solution_for_4th_Multi-modal_Aerial_View_Image_Challenge_CVPRW_2026_paper.html) · CVPR Workshops (PBVS) 2026
 - [Are Image-to-Video Models Good Zero-Shot Image Editors?](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Are_Image-to-Video_Models_Good_Zero-Shot_Image_Editors_CVPR_2026_paper.html) · CVPR 2026
-- [Noise-Free One-Step LoRA for Task-Driven Image Restoration with Diffusion Priors](https://arxiv.org/abs/2607.25390) · ACCV 2026 (accepted)
-- [Dynamics-Inspired Diffusion for Foreground-Preserving Document Background Editing](https://arxiv.org/abs/2601.21857) · ACCV 2026 (accepted)
+- [Noise-Free One-Step LoRA for Task-Driven Image Restoration with Diffusion Priors](https://openaccess.thecvf.com/content/ACCV2026/html/Kim_Noise-Free_One-Step_LoRA_for_Task-Driven_Image_Restoration_with_Diffusion_Priors_ACCV_2026_paper.html) · ACCV 2026
+- [Dynamics-Inspired Diffusion for Foreground-Preserving Document Background Editing](https://openaccess.thecvf.com/content/ACCV2026/html/Kang_Dynamics-Inspired_Diffusion_for_Foreground-Preserving_Document_Background_Editing_ACCV_2026_paper.html) · ACCV 2026
 - [Shape-Aware Diffusion for Nighttime Human Shadow Removal](https://doi.org/10.1145/3829339.3847816) · SIGGRAPH Asia 2026 Technical Communications
 - [SegRender: Precise Control of Product Component and Material Inpainting in Diffusion Models via Interactive Segmentation](https://doi.org/10.1145/3829333.3847878) · SIGGRAPH Asia 2026 Posters
 
