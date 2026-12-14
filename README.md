@@ -2,7 +2,7 @@
 
 # Diffusion for Image-to-Image Translation [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/wd1511/Awesome-Diffusion-for-Image-Translation)
 
-Selected papers on diffusion and flow models for image translation, editing, and style transfer. **Last updated: 2026-12-09.** For the complete list of papers and their authors, see the [full bibliography](README-detailed.md).
+Selected papers on diffusion and flow models for image translation, editing, and style transfer. **Last updated: 2026-12-14.** For the complete list of papers and their authors, see the [full bibliography](README-detailed.md).
 
 [Datasets](#datasets) | [2026](#2026) | [2025](#2025) | [2024](#2024) | [2023](#2023) | [2022](#2022) | [2021 and earlier](#2021-and-earlier)
 
@@ -24,6 +24,14 @@ Selected papers on diffusion and flow models for image translation, editing, and
 
 ## 2026
 
+- [Don't Disconnect, Just Redirect: Rotation-Based Residual Steering for Multi-Instance Image Editing](https://arxiv.org/abs/2612.18495) · arXiv 2026
+- [Fast Cross-Domain Image Composition via One-Step Inversion](https://arxiv.org/abs/2612.17929) · arXiv 2026
+- [Code as Pixels: Language Model Programs for Better Image Diffusion](https://arxiv.org/abs/2612.17346) · arXiv 2026
+- [Agentic Video Motion Editing with Point Tracks](https://arxiv.org/abs/2612.17336) · arXiv 2026
+- [Drift Rehearsal: Learning Error Compensation for Multi-Turn Image Editing](https://arxiv.org/abs/2612.17123) · arXiv 2026
+- [TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video](https://arxiv.org/abs/2612.16588) · arXiv 2026
+- [ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns](https://arxiv.org/abs/2612.16323) · arXiv 2026
+- [ReCAST: Long-Horizon Multi-Turn Image Editing via Sequential Resampling](https://arxiv.org/abs/2612.14085) · arXiv 2026
 - [WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On](https://arxiv.org/abs/2612.13700) · arXiv 2026
 - [STAR: Task-Adaptive Dual-Axis Control for Unified Training-Free Image Editing](https://arxiv.org/abs/2612.12475) · arXiv 2026 (accepted at AAAI 2027)
 - [HalluciText: Mitigating Text Hallucinations in Diffusion-Based Image Restoration](https://neurips.cc/virtual/2026/poster/155031) · NeurIPS 2026 (accepted poster)

@@ -2,7 +2,7 @@
 
 # Datasets and benchmarks
 
-**Last updated: 2026-12-09.**
+**Last updated: 2026-12-14.**
 
 [Datasets](datasets.md) | [2026](2026.md) | [2025](2025.md) | [2024](2024.md) | [2023](2023.md) | [2022](2022.md) | [2021 and earlier](before-2021.md)
 
@@ -35,6 +35,10 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 
 ### Style Transfer and Image Editing Benchmarks
 
+- MTER-Bench (retention of earlier instructions across multiple edits, 2026) [[Paper](https://arxiv.org/abs/2612.17123)] [[GitHub](https://github.com/ZhuJiwei111/Drift-Rehearsal)] <br>
+- C³-Edit Bench (1,300 complex editing tasks across four difficulty levels, 2026) [[Paper](https://arxiv.org/abs/2612.16893)] [[GitHub](https://github.com/VisionXLab/C3-Edit)] [[Dataset](https://huggingface.co/datasets/VisionXLab/C3-Edit)] <br>
+- ReSwap (tests whether image editing judges distinguish requested and unrequested changes, 2026) [[Paper](https://arxiv.org/abs/2612.16052)] [[Project](https://wannagetacat.github.io/ReSwap/)] [[Dataset](https://huggingface.co/datasets/sihyuun/ReSwap)] <br>
+- AnomCraft (mask-free reference-guided anomaly generation, 2026) [[Paper](https://arxiv.org/abs/2612.14961)] [[GitHub](https://github.com/mdswyz/AnomCraft)] <br>
 - Lens-Edit-200M (203 million editing pairs for post-training image editors, 2026) [[Paper](https://arxiv.org/abs/2612.05807)] <br>
 - ORIE-25K / ORIE-Bench (ordinal references to repeated object instances in image editing, 2026) [[Paper](https://arxiv.org/abs/2612.08699)] <br>
 - CalliCanvasBench (347 reference-conditioned full-page Chinese calligraphy generation cases) [[Paper](https://arxiv.org/abs/2612.02117)] <br>
@@ -107,6 +111,7 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 
 ### Video Editing and Stylization Benchmarks
 
+- PCVE-RigidBench (paired source and counterfactual videos with physical ground truth, 2026) [[Paper](https://arxiv.org/abs/2609.35134)] [[GitHub](https://github.com/Hammour-steak/VideoPhysEdit)] <br>
 - WearAct-Bench (garment fidelity, long-term consistency and human–garment interaction, 2026) [[Paper](https://arxiv.org/abs/2612.13700)] [[Dataset](https://huggingface.co/datasets/TaobaoTmall-AlgorithmProducts/WearAct-Bench)] <br>
 - MSESpace (560 human-verified source videos and instructions for editing across shots, 2026) [[Paper](https://arxiv.org/abs/2612.10998)] <br>
 - AVANT-Bench (joint audio–video editing tasks and cross-modal consistency, 2026) [[Paper](https://arxiv.org/abs/2612.08199)] [[Project](https://kkwenz.github.io/AVANT/)] <br>
@@ -128,6 +133,8 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 
 ### Image Restoration Benchmarks
 
+- RealHDR-Bench (340 damaged historical document crops, AAAI 2027 (accepted)) [[Paper](https://arxiv.org/abs/2612.17201)] [[GitHub](https://github.com/hehuiguo/RealHDR)] <br>
+- CCSR (over 11,000 aligned shadow and shadow-free aerial image pairs, AAAI 2027 (accepted)) [[Paper](https://arxiv.org/abs/2612.14367)] <br>
 - BlurScope (rendered motion-blur exposures with matched sharp targets) [[Paper](https://arxiv.org/abs/2612.00266)] <br>
 - CodedHDR (27 coded RAW videos for evaluating single-shot HDR reconstruction) [[Paper](https://arxiv.org/abs/2612.00855)] [[GitHub](https://github.com/Prsteps/CodedHDR)] <br>
 
