@@ -2,7 +2,7 @@
 
 # Datasets and benchmarks
 
-**Last updated: 2026-12-14.**
+**Last updated: 2026-12-17.**
 
 [Datasets](datasets.md) | [2026](2026.md) | [2025](2025.md) | [2024](2024.md) | [2023](2023.md) | [2022](2022.md) | [2021 and earlier](before-2021.md)
 
@@ -35,6 +35,9 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 
 ### Style Transfer and Image Editing Benchmarks
 
+- FakeFlickr (349,613 generated or edited images paired with 31,783 real photographs, 2026) [[Paper](https://arxiv.org/abs/2612.22133)] [[GitHub](https://github.com/marek-lechowicz/fakeflickr-benchmark)] [[Dataset](https://huggingface.co/datasets/marek-lechowicz/FakeFlickr)] <br>
+- VPEBench (742 visual prompt editing cases across 17 tasks, 2026) [[Paper](https://arxiv.org/abs/2612.17461)] [[GitHub](https://github.com/Dwell-Jing/vpebench)] [[Dataset](https://huggingface.co/datasets/Whalesjyb/VPEBench)] <br>
+- MIRA-Bench (200 images with instance masks and five simultaneous editing instructions per image, 2026) [[Paper](https://arxiv.org/abs/2604.05180)] [[GitHub](https://github.com/ZiqianLiu666/MIRAGE)] <br>
 - MTER-Bench (retention of earlier instructions across multiple edits, 2026) [[Paper](https://arxiv.org/abs/2612.17123)] [[GitHub](https://github.com/ZhuJiwei111/Drift-Rehearsal)] <br>
 - C³-Edit Bench (1,300 complex editing tasks across four difficulty levels, 2026) [[Paper](https://arxiv.org/abs/2612.16893)] [[GitHub](https://github.com/VisionXLab/C3-Edit)] [[Dataset](https://huggingface.co/datasets/VisionXLab/C3-Edit)] <br>
 - ReSwap (tests whether image editing judges distinguish requested and unrequested changes, 2026) [[Paper](https://arxiv.org/abs/2612.16052)] [[Project](https://wannagetacat.github.io/ReSwap/)] [[Dataset](https://huggingface.co/datasets/sihyuun/ReSwap)] <br>
@@ -111,6 +114,11 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 
 ### Video Editing and Stylization Benchmarks
 
+- CoW-Bench (140 real videos covering seven classes of physical consequences, 2026) [[Paper](https://arxiv.org/abs/2612.26047)] [[GitHub](https://github.com/SpXace/Chain-of-World)] [[Dataset](https://huggingface.co/datasets/SpXace/CoW-Bench)] <br>
+- NoSeam (matched source videos for evaluating detection of paste-back and whole-frame person edits, 2026) [[Paper](https://arxiv.org/abs/2612.22751)] [[Project](https://yanan-wang-cs.github.io/NoSeam/)] [[GitHub](https://github.com/Yanan-Wang-cs/NoSeam)] <br>
+- UE-Edit-410K (410,445 instruction-guided video editing triplets rendered in Unreal Engine, 2026) [[Paper](https://arxiv.org/abs/2612.21694)] [[Project](https://cuc-mipg.github.io/UE-Edit.github.io/)] <br>
+- EraseKeep-Bench (1,200 paired variants for video erasure and preservation across six tasks and nine languages, 2026) [[Paper](https://arxiv.org/abs/2612.20776)] <br>
+- MTVEdit-Bench (2,375 annotated edits across 350 multi-turn video editing chains, 2026) [[Paper](https://arxiv.org/abs/2612.20174)] [[Project](https://mtvedit-bench.github.io/)] <br>
 - PCVE-RigidBench (paired source and counterfactual videos with physical ground truth, 2026) [[Paper](https://arxiv.org/abs/2609.35134)] [[GitHub](https://github.com/Hammour-steak/VideoPhysEdit)] <br>
 - WearAct-Bench (garment fidelity, long-term consistency and human–garment interaction, 2026) [[Paper](https://arxiv.org/abs/2612.13700)] [[Dataset](https://huggingface.co/datasets/TaobaoTmall-AlgorithmProducts/WearAct-Bench)] <br>
 - MSESpace (560 human-verified source videos and instructions for editing across shots, 2026) [[Paper](https://arxiv.org/abs/2612.10998)] <br>
@@ -133,6 +141,8 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 
 ### Image Restoration Benchmarks
 
+- AVT-VQDB-UHD-1-VSR and AVT-VSR-2 (two subjective video quality datasets for super-resolution, 2026) [[Paper](https://arxiv.org/abs/2612.25423)] [[GitHub](https://github.com/Telecommunication-Telemedia-Assessment/AVT-VQDB-UHD-1-VSR)] [[GitHub](https://github.com/Telecommunication-Telemedia-Assessment/AVT-VSR-2)] <br>
+- MovieID (reference-guided face video restoration and identity preservation, 2026) [[Paper](https://arxiv.org/abs/2612.20866)] <br>
 - RealHDR-Bench (340 damaged historical document crops, AAAI 2027 (accepted)) [[Paper](https://arxiv.org/abs/2612.17201)] [[GitHub](https://github.com/hehuiguo/RealHDR)] <br>
 - CCSR (over 11,000 aligned shadow and shadow-free aerial image pairs, AAAI 2027 (accepted)) [[Paper](https://arxiv.org/abs/2612.14367)] <br>
 - BlurScope (rendered motion-blur exposures with matched sharp targets) [[Paper](https://arxiv.org/abs/2612.00266)] <br>

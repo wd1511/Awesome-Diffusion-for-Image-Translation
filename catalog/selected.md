@@ -16,6 +16,15 @@
 
 ## 2026
 
+- [Chain-of-World: Video Editing Where the World Follows the Laws of Physics](https://arxiv.org/abs/2612.26047) · arXiv 2026
+- [CMDiff: Cross Modality Guidance for Guided Thermal Super-Resolution with Diffusion Models](https://arxiv.org/abs/2612.25995) · IJCNN 2026
+- [IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing](https://arxiv.org/abs/2612.25016) · arXiv 2026
+- [ReliMVTON: Multi-View Virtual Try-On via Target-Conditioned View Reliability](https://arxiv.org/abs/2612.23853) · WACV 2027 (accepted)
+- [PointLUT: Point-Conditioned Flow Matching for 3D LUT-Based Photorealistic Style Transfer](https://arxiv.org/abs/2612.21456) · AAAI 2027 (accepted)
+- [DiCa: Displacement-Guided Caching for Multimodal Flow Editing](https://arxiv.org/abs/2612.20972) · arXiv 2026
+- [FaithfulEdit: Faithful, Fast, and Training-free Source-to-Target Image Editing via Schrödinger Bridge Transition](https://arxiv.org/abs/2612.20373) · arXiv 2026
+- [PB-Flow: Preserving Background via Spatial Proximal Control for Flow-Based Local Image Editing](https://arxiv.org/abs/2612.19169) · arXiv 2026
+- [MFKP-VVTO: mask-free video virtual try-on via keyframe guidance](https://doi.org/10.1038/s41598-026-84051-8) · Scientific Reports 2026
 - [Don't Disconnect, Just Redirect: Rotation-Based Residual Steering for Multi-Instance Image Editing](https://arxiv.org/abs/2612.18495) · arXiv 2026
 - [Fast Cross-Domain Image Composition via One-Step Inversion](https://arxiv.org/abs/2612.17929) · arXiv 2026
 - [Code as Pixels: Language Model Programs for Better Image Diffusion](https://arxiv.org/abs/2612.17346) · arXiv 2026
