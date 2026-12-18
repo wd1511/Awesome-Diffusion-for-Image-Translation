@@ -16,6 +16,12 @@
 
 ## 2026
 
+- [AffectEdit: What Should an Affective Image Editing Metric Measure?](https://arxiv.org/abs/2612.28798) · arXiv 2026
+- [Reusing Learned Degradation Models via Counter-Degradation Guidance for Diffusion Dehazing](https://arxiv.org/abs/2612.28660) · arXiv 2026
+- [What Limits Few-Step Diffusion Bridge Sampling?](https://arxiv.org/abs/2612.27924) · AAAI 2027 (accepted)
+- [PromptRoute: Routing Different Image Customization Tasks in a Unified Model via Simple Prompts](https://arxiv.org/abs/2612.26844) · arXiv 2026
+- [Aurora: Unified Video Editing with a Tool-Using Agent](https://neurips.cc/virtual/2026/poster/149555) · NeurIPS 2026
+- [CoVisIT: Cross-modal Prior Guided Diffusion Model for Visible-to-Infrared Image Translation](https://neurips.cc/virtual/2026/poster/152458) · NeurIPS 2026
 - [Chain-of-World: Video Editing Where the World Follows the Laws of Physics](https://arxiv.org/abs/2612.26047) · arXiv 2026
 - [CMDiff: Cross Modality Guidance for Guided Thermal Super-Resolution with Diffusion Models](https://arxiv.org/abs/2612.25995) · IJCNN 2026
 - [IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing](https://arxiv.org/abs/2612.25016) · arXiv 2026

@@ -1,6 +1,6 @@
 # Full bibliography
 
-**Last updated: 2026-12-17.**
+**Last updated: 2026-12-19.**
 
 <details>
 <summary>Paper entry format</summary>
@@ -45,6 +45,7 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 
 ### Style Transfer and Image Editing Benchmarks
 
+- AffectEdit (1,406 edits from five image editors rated for emotional effect and scene preservation, 2026) [[Paper](https://arxiv.org/abs/2612.28798)] <br>
 - FakeFlickr (349,613 generated or edited images paired with 31,783 real photographs, 2026) [[Paper](https://arxiv.org/abs/2612.22133)] [[GitHub](https://github.com/marek-lechowicz/fakeflickr-benchmark)] [[Dataset](https://huggingface.co/datasets/marek-lechowicz/FakeFlickr)] <br>
 - VPEBench (742 visual prompt editing cases across 17 tasks, 2026) [[Paper](https://arxiv.org/abs/2612.17461)] [[GitHub](https://github.com/Dwell-Jing/vpebench)] [[Dataset](https://huggingface.co/datasets/Whalesjyb/VPEBench)] <br>
 - MIRA-Bench (200 images with instance masks and five simultaneous editing instructions per image, 2026) [[Paper](https://arxiv.org/abs/2604.05180)] [[GitHub](https://github.com/ZiqianLiu666/MIRAGE)] <br>
@@ -124,6 +125,9 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 
 ### Video Editing and Stylization Benchmarks
 
+- StereoBench-100 (100 stereo clips with ground-truth right views and visibility masks, 2026) [[Paper](https://arxiv.org/abs/2612.28176)] [[GitHub](https://github.com/MindVision-AI/GeoSVS)] <br>
+- TeleMatte (950 synthetic video call clips with per-frame alpha mattes, 2026) [[Paper](https://arxiv.org/abs/2612.27925)] <br>
+- AVENUE (1,291 source clips and 7,957 audio, video and joint editing instructions, 2026) [[Paper](https://neurips.cc/virtual/2026/poster/138887)] <br>
 - CoW-Bench (140 real videos covering seven classes of physical consequences, 2026) [[Paper](https://arxiv.org/abs/2612.26047)] [[GitHub](https://github.com/SpXace/Chain-of-World)] [[Dataset](https://huggingface.co/datasets/SpXace/CoW-Bench)] <br>
 - NoSeam (matched source videos for evaluating detection of paste-back and whole-frame person edits, 2026) [[Paper](https://arxiv.org/abs/2612.22751)] [[Project](https://yanan-wang-cs.github.io/NoSeam/)] [[GitHub](https://github.com/Yanan-Wang-cs/NoSeam)] <br>
 - UE-Edit-410K (410,445 instruction-guided video editing triplets rendered in Unreal Engine, 2026) [[Paper](https://arxiv.org/abs/2612.21694)] [[Project](https://cuc-mipg.github.io/UE-Edit.github.io/)] <br>
@@ -179,6 +183,131 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 - BRIDGE (2026; dataset release forthcoming) [[Paper](https://arxiv.org/abs/2611.13883)] [[Documentation](https://github.com/JAMielcarz/BRIDGE-dataset)] <br>
 
 ## 2026
+
+**AffectEdit: What Should an Affective Image Editing Metric Measure?** <br>
+*Kilichbek Haydarov, Digbalay Bose, Sanjoy Chowdhury, Sayan Nag, Mohamed Elhoseiny.* <br>
+**Image Editing / Evaluation**, King Abdullah University of Science and Technology & Adobe & University of Maryland, College Park <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.28798)] <br>
+
+**Reusing Learned Degradation Models via Counter-Degradation Guidance for Diffusion Dehazing** <br>
+*Miso Park, Boseok Jang, Bushin Choi, Yong-Goo Shin.* <br>
+**Image Dehazing**, Korea University <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.28660)] <br>
+
+**Seeing Around Occlusions: Steering Video Diffusion with Geometric Anchors for Training-Free Stereo Video Synthesis** <br>
+*Yu Jiang, Xiaoyan Li, Chaofeng Chen.* <br>
+**Stereo Video Synthesis**, Wuhan University & Beijing University of Technology & Institute for Math and AI, Wuhan <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.28176)] [[GitHub](https://github.com/MindVision-AI/GeoSVS)] <br>
+
+**Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution** <br>
+*Yunan Liu, Yueming Hu, Man Wu, Chen Li, Hao Yang, Lu Wang.* <br>
+**Remote Sensing Image Super-Resolution**, Hainan University & Hainan Provincial Engineering Research Center for Spatial Data Application <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.27968)] <br>
+
+**TeleMatte: Synthesizing Video Matting Data for Background Replacement in Video Calls** <br>
+*Prakrut Patel, Ryan Krasinski, Haoze Li, Katie Sugg, Shikha Vyas, Shreya Ravi, Mengnan Wang, Miao Song, Roni Sengupta.* <br>
+**Video Matting / Dataset**, University of North Carolina at Chapel Hill & Lenovo <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.27925)] <br>
+
+**What Limits Few-Step Diffusion Bridge Sampling?** <br>
+*Sankarshana Venugopal, Mohammad Mostafavi, Jonghyun Choi.* <br>
+**Base I2I Translation**, Seoul National University <br>
+AAAI 2027 (accepted). [[PDF](https://arxiv.org/abs/2612.27924)] <br>
+
+**Comparing Blind Restoration and Image-to-Video Generation for Identity Verification under Face Degradation** <br>
+*Yen Nguyen Thi, Huyen Dao Thi, Hieu Vu Dinh, Cong Tran, Nam Vu Hoai, Hassan Ugail.* <br>
+**Face Restoration / Evaluation**, Posts and Telecommunications Institute of Technology & University of Bradford <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.26883)] [[GitHub](https://github.com/Yin-nt/identity-preservation-evaluation)] <br>
+
+**PromptRoute: Routing Different Image Customization Tasks in a Unified Model via Simple Prompts** <br>
+*Shiwen Zhang.* <br>
+**Image Style Transfer / Customization**, StyleEMP.ai <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2612.26844)] [[GitHub](https://github.com/witcherofresearch/PromptRoute)] <br>
+
+**SPIN: Image Immunization Against Diffusion Editing via Single-Step Projection in Stochastic Neighborhoods** <br>
+*Fengming Gu, Jie Zhang, Zhongqi Wang, Qiankun Li, Shiguang Shan, Xilin Chen.* <br>
+**Image Editing / Robustness**, University of Chinese Academy of Sciences & Institute of Computing Technology, Chinese Academy of Sciences & Imperial College London <br>
+arXiv 2026. [[PDF](https://arxiv.org/abs/2610.06334)] <br>
+
+**CFDiffusion: Toward Consistent and Faithful Human Image Animation with Diffusion Models** <br>
+*Haoyu Zhao, Haoran Chen, Jiaxi Gu, Qingping Zheng, Zhongang Qi, Yeying Jin, Zuxuan Wu, Yu-Gang Jiang.* <br>
+**Human Image Animation**, Fudan University & Tencent & Xiamen University & vivo <br>
+IEEE Transactions on Image Processing 2026. [[Journal](https://doi.org/10.1109/tip.2026.3762969)] <br>
+
+**Spatial-Temporal Adaptive Forward Attention Control for training-free diffusion style transfer** <br>
+*Yaqian Wang, Shuxu Jing.* <br>
+**Image Style Transfer** <br>
+Computers & Graphics 2026. [[Journal](https://doi.org/10.1016/j.cag.2026.104815)] <br>
+
+**Aurora: Unified Video Editing with a Tool-Using Agent** <br>
+*Yongsheng Yu, Ziyun Zeng, Zhiyuan Xiao, Zhenghong Zhou, Hang Hua, Wei Xiong, Jiebo Luo.* <br>
+**Video Editing** <br>
+NeurIPS 2026. [[Conference](https://neurips.cc/virtual/2026/poster/149555)] <br>
+
+**CoVisIT: Cross-modal Prior Guided Diffusion Model for Visible-to-Infrared Image Translation** <br>
+*Linfeng Tang, Tong Hu, Hao Zhang, Zizhuo Li, Han Xu, Zhenfeng Shao, Jiayi Ma.* <br>
+**Visible-to-Infrared Image Translation** <br>
+NeurIPS 2026. [[Conference](https://neurips.cc/virtual/2026/poster/152458)] <br>
+
+**Beyond Single-Shot Conditioning: Test-Time Condition Refinement for Diffusion-Based Image Restoration** <br>
+*Aiping Zhang, Jiangang Wang, Shangquan Sun, Yuning Cui, Fan Li, Renjing Pei, Wenqi Ren, Xiaochun Cao.* <br>
+**Image Restoration** <br>
+NeurIPS 2026. [[Conference](https://neurips.cc/virtual/2026/poster/153799)] <br>
+
+**PRISM: Prior Rectification and Uncertainty-Aware Structure Modeling for Diffusion-Based Text Image Super-Resolution** <br>
+*Zihang Xu, Xiaoyang Liu, Zheng Chen, Yulun Zhang, Xiaokang Yang.* <br>
+**Scene Text Image Super-Resolution** <br>
+NeurIPS 2026. [[Conference](https://neurips.cc/virtual/2026/poster/151894)] <br>
+
+**FEAD: Fine-Grained Epipolar Attention Diffusion for Large-Disparity Light Field Spatial Super-Resolution** <br>
+*Wenbin Wang, Youfang Lin, Gao Chen, Shuo Zhang.* <br>
+**Light Field Super-Resolution** <br>
+NeurIPS 2026. [[Conference](https://neurips.cc/virtual/2026/poster/152855)] <br>
+
+**When Latents Forget Pixels: Restoring Fidelity in Diffusion Transformer Super-Resolution** <br>
+*Yu Shi, Yuyao Zhang, Yu-Wing Tai.* <br>
+**Image Super-Resolution** <br>
+NeurIPS 2026. [[Conference](https://neurips.cc/virtual/2026/poster/155544)] <br>
+
+**Everything at Every Scale: Scale-Invariant Diffusion with Continuous Super-Resolution** <br>
+*Jessie Chen, Zhuo Chen, Archer Wang, Jeff Gore, Bill Freeman, Congyue Deng, Marin Soljacic.* <br>
+**Image Super-Resolution** <br>
+NeurIPS 2026. [[Conference](https://neurips.cc/virtual/2026/poster/150103)] <br>
+
+**AVENUE: Audio-Video Editing Understanding and Evaluation** <br>
+*Hayeon Kim, Yoojin Jang, Jaejun Yoo.* <br>
+**Audio-Visual Editing / Evaluation** <br>
+NeurIPS 2026. [[Conference](https://neurips.cc/virtual/2026/poster/138887)] <br>
+
+**Vera: A Layered Diffusion Model for Content-Preserving Video Editing** <br>
+*Hongkai Zheng, Ta-Ying Cheng, Benjamin Klein, Yisong Yue, Zhuoning Yuan.* <br>
+**Video Editing** <br>
+TMLR 2026. [[Paper](https://openreview.net/forum?id=aDJRKLtUeQ)] <br>
+
+**Faithful Image Editing via Degraded Representations** <br>
+*Shahin Hakemi, Naveed Akhtar, Ghulam Mubashar Hassan, Ajmal Saeed Mian.* <br>
+**Image Editing** <br>
+TMLR 2026. [[Paper](https://openreview.net/forum?id=U2fY7u10QY)] <br>
+
+**Efficient Image Restoration with State-Dependent Forward Diffusion** <br>
+*Ziwei Luo, Fredrik K. Gustafsson, Jens Sjölund, Thomas B. Schön.* <br>
+**Image Restoration** <br>
+TMLR 2026. [[Paper](https://openreview.net/forum?id=Eq9k6Va3hY)] <br>
+
+**Adaptive multi-frame sampling for consistent zero-shot text-to-video editing** <br>
+*Thérèse Tisseau des Escotais, Clément Rambour, Bertrand Leroy, Arnaud Breloy.* <br>
+**Video Editing** <br>
+TMLR 2026. [[Paper](https://openreview.net/forum?id=vcZ6qdbADL)] <br>
+
+**Discontinuity-Preserving Image Super-Resolution using MRF-Regularized One-Step Diffusion** <br>
+*Sanchar Palit, Subhasis Chaudhuri, Biplab Banerjee.* <br>
+**Image Super-Resolution** <br>
+TMLR 2026. [[Paper](https://openreview.net/forum?id=CLrWXyyL5c)] <br>
+
+**Complex-Edit: CoT-Like Instruction Generation for Complexity-Controllable Image Editing Benchmark** <br>
+*Siwei Yang, Mude Hui, Bingchen Zhao, Yuyin Zhou, Nataniel Ruiz, Cihang Xie.* <br>
+**Image Editing / Evaluation** <br>
+TMLR 2026. [[Paper](https://openreview.net/forum?id=lL1JR6dxG8)] <br>
 
 **GlyphTune: Controlling Stroke Deformation for Chinese Semantic Typography** <br>
 *Kunchong Shi, Jing Zhang.* <br>
@@ -3266,7 +3395,7 @@ arXiv 2026. [[PDF](https://arxiv.org/abs/2609.13239)] <br>
 **AffectDelta: Beyond Emotion Labels for Image Editing** <br>
 *Xingzu Zhan, Lin Gu, Ruogu Fang.* <br>
 **Image Editing** <br>
-arXiv 2026. [[PDF](https://arxiv.org/abs/2609.02616)] <br>
+AAAI 2027 (accepted). [[PDF](https://arxiv.org/abs/2609.02616)] <br>
 
 **RGB-to-IR image translation for infrared vehicle detection in unseen UAV domains** <br>
 *Thijs A. Eker, Ella P. Fokkinga, Jan Erik van Woerden, Elfi I. S. Hofmeijer, Sebastiaan P. Snel, Klamer Schutte, Friso G. Heslinga.* <br>

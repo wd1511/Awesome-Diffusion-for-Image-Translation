@@ -2,7 +2,7 @@
 
 # Datasets and benchmarks
 
-**Last updated: 2026-12-17.**
+**Last updated: 2026-12-19.**
 
 [Datasets](datasets.md) | [2026](2026.md) | [2025](2025.md) | [2024](2024.md) | [2023](2023.md) | [2022](2022.md) | [2021 and earlier](before-2021.md)
 
@@ -35,6 +35,7 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 
 ### Style Transfer and Image Editing Benchmarks
 
+- AffectEdit (1,406 edits from five image editors rated for emotional effect and scene preservation, 2026) [[Paper](https://arxiv.org/abs/2612.28798)] <br>
 - FakeFlickr (349,613 generated or edited images paired with 31,783 real photographs, 2026) [[Paper](https://arxiv.org/abs/2612.22133)] [[GitHub](https://github.com/marek-lechowicz/fakeflickr-benchmark)] [[Dataset](https://huggingface.co/datasets/marek-lechowicz/FakeFlickr)] <br>
 - VPEBench (742 visual prompt editing cases across 17 tasks, 2026) [[Paper](https://arxiv.org/abs/2612.17461)] [[GitHub](https://github.com/Dwell-Jing/vpebench)] [[Dataset](https://huggingface.co/datasets/Whalesjyb/VPEBench)] <br>
 - MIRA-Bench (200 images with instance masks and five simultaneous editing instructions per image, 2026) [[Paper](https://arxiv.org/abs/2604.05180)] [[GitHub](https://github.com/ZiqianLiu666/MIRAGE)] <br>
@@ -114,6 +115,9 @@ Prostate-MRI-US-Biopsy dataset [[Download1](https://www.cancerimagingarchive.net
 
 ### Video Editing and Stylization Benchmarks
 
+- StereoBench-100 (100 stereo clips with ground-truth right views and visibility masks, 2026) [[Paper](https://arxiv.org/abs/2612.28176)] [[GitHub](https://github.com/MindVision-AI/GeoSVS)] <br>
+- TeleMatte (950 synthetic video call clips with per-frame alpha mattes, 2026) [[Paper](https://arxiv.org/abs/2612.27925)] <br>
+- AVENUE (1,291 source clips and 7,957 audio, video and joint editing instructions, 2026) [[Paper](https://neurips.cc/virtual/2026/poster/138887)] <br>
 - CoW-Bench (140 real videos covering seven classes of physical consequences, 2026) [[Paper](https://arxiv.org/abs/2612.26047)] [[GitHub](https://github.com/SpXace/Chain-of-World)] [[Dataset](https://huggingface.co/datasets/SpXace/CoW-Bench)] <br>
 - NoSeam (matched source videos for evaluating detection of paste-back and whole-frame person edits, 2026) [[Paper](https://arxiv.org/abs/2612.22751)] [[Project](https://yanan-wang-cs.github.io/NoSeam/)] [[GitHub](https://github.com/Yanan-Wang-cs/NoSeam)] <br>
 - UE-Edit-410K (410,445 instruction-guided video editing triplets rendered in Unreal Engine, 2026) [[Paper](https://arxiv.org/abs/2612.21694)] [[Project](https://cuc-mipg.github.io/UE-Edit.github.io/)] <br>
